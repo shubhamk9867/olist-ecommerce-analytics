@@ -111,6 +111,16 @@ If your imported table names differ, update the table references before running 
 
 See [powerbi/DAX_MEASURES.md](powerbi/DAX_MEASURES.md) for the KPI definitions, DAX examples, recommended relationships, and a four-page report layout. The repository currently contains the report specification and measures—not a validated native `.pbix` file.
 
+
+## Study and interview documentation
+
+- [Complete Study Guide](docs/STUDY_GUIDE.md) — source tables, grain, Python, SQL, KPIs, dashboard interpretation, study plan, and practice questions.
+- [KPI Dictionary](docs/KPI_DICTIONARY.md) — precise definitions, denominators, SQL examples, and reconciliation rules.
+- [Power BI Build Guide](docs/POWER_BI_BUILD_GUIDE.md) — step-by-step model, DAX, four report pages, and validation.
+- [Interview Preparation](docs/INTERVIEW_PREP.md) — technical questions, scenarios, project walkthrough, and readiness checklist.
+- [End-to-End Walkthrough](docs/PROJECT_WALKTHROUGH.md) — how to run, validate, present, and publish the project.
+- [Business Case](docs/BUSINESS_CASE.md) — stakeholders, decisions, and analytical scope.
+
 ## Data model
 
 Recommended analytical model:
